@@ -58,7 +58,14 @@ code { font-size: .92em; background: #e6f0f8; padding: .1em .4em; border-radius:
 .nav { position: fixed; inset: 0 0 auto; z-index: 50; transition: background .25s ease, box-shadow .25s ease, backdrop-filter .25s ease; }
 .nav-row { display: flex; align-items: center; gap: 28px; height: 72px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 1.15rem; letter-spacing: -.01em; }
-.brand img { filter: drop-shadow(0 0 10px rgba(124, 240, 74, .6)); }
+.brand img { filter: drop-shadow(0 0 10px rgba(90, 120, 255, .55)); }
+/* The brand (owner, 13 Dec 2026): the split A, "Agentic" in white and "Sims" in cyan-to-violet, and the product line
+   "AI gaming suite" in a capsule with the same gradient rim. Same values as the app (desktop/MainWindow.Pages.cs). */
+.sims { background: linear-gradient(90deg, #1ED8FF, #9A4BEB); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.product-pill { display: inline-block; margin: 0 0 14px; padding: 5px 16px 6px; border-radius: 999px; font-size: .82rem; font-weight: 600;
+  letter-spacing: .02em; color: #fff; border: 1.5px solid transparent;
+  background: linear-gradient(rgba(10, 20, 80, .55), rgba(10, 20, 80, .55)) padding-box, linear-gradient(90deg, #1ED8FF, #9A4BEB) border-box; }
+.product-pill::before, .product-pill::after { content: "·"; margin: 0 .6em; opacity: .8; }
 .nav nav { display: flex; gap: 26px; margin-left: auto; }
 .nav nav a { color: rgba(255, 255, 255, .82); text-decoration: none; font-weight: 600; font-size: .95rem; }
 .nav nav a:hover { color: var(--white); }
@@ -74,7 +81,7 @@ code { font-size: .92em; background: #e6f0f8; padding: .1em .4em; border-radius:
 .hero { padding: 150px 0 60px; }
 .hero-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 40px; align-items: center; position: relative; }
 .hero h1 { font-size: clamp(2.8rem, 6.4vw, 5rem); letter-spacing: -.035em; line-height: 1.02; margin-bottom: 24px; }
-.accent { background: linear-gradient(90deg, #b9f46f, #5ed3a8 60%, #3ec1e6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.accent { background: linear-gradient(90deg, #1ED8FF, #5A8CFF 55%, #B05BEF); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .lede { font-size: 1.18rem; color: #cfe4f4; max-width: 34em; margin-bottom: 32px; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
 .cta-center { justify-content: center; }
@@ -193,7 +200,7 @@ code { font-size: .92em; background: #e6f0f8; padding: .1em .4em; border-radius:
 .edition-premium { background: linear-gradient(160deg, #ffffff, #eef7ff 60%, #eefbe6); border: 1px solid #cfe6f6; box-shadow: var(--shadow); }
 .tag { font-size: .72rem; font-family: var(--font); letter-spacing: .1em; text-transform: uppercase; background: #e3f0fa; color: #0e5a8f; padding: 4px 10px; border-radius: 999px; font-weight: 700; }
 .support { max-width: 980px; margin: 30px auto 0; display: flex; gap: 18px; align-items: center; padding: 22px 28px; border-radius: 20px; background: #f7fbfe; border: 1px dashed #c8dfef; color: var(--muted); }
-.support img { flex: none; filter: drop-shadow(0 0 8px rgba(124, 240, 74, .5)); }
+.support img { flex: none; filter: drop-shadow(0 0 8px rgba(90, 120, 255, .5)); }
 
 /* Test-build status: amber, calm, impossible to miss. */
 .status-pill { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px; padding: 8px 16px 8px 10px; border-radius: 999px; background: rgba(255, 196, 77, .14); box-shadow: inset 0 0 0 1px rgba(255, 196, 77, .5); color: #ffe3a3; text-decoration: none; font-size: .92rem; line-height: 1.35; }
@@ -275,7 +282,7 @@ code { font-size: .92em; background: #e6f0f8; padding: .1em .4em; border-radius:
 /* Final call and footer */
 .final { padding: 130px 0; text-align: center; }
 .final-inner { position: relative; }
-.final-gem { margin: 0 auto 24px; filter: drop-shadow(0 0 24px rgba(124, 240, 74, .7)); }
+.final-gem { margin: 0 auto 24px; filter: drop-shadow(0 0 24px rgba(90, 120, 255, .65)); }
 .final h2 { font-size: clamp(2.4rem, 5vw, 3.8rem); margin-bottom: 14px; }
 .final p { color: #cfe4f4; font-size: 1.15rem; margin-bottom: 34px; }
 .footer { background: var(--night); color: #9fbcd2; padding: 50px 0 40px; font-size: .92rem; }
