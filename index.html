@@ -2,750 +2,261 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agentic Sims, the AI gaming suite | Free Sims 4 AI Chat Mod Powered by Voxta</title>
-<meta name="description" content="Talk to your Sims with Agentic Sims, a free Sims 4 AI conversation mod powered by Voxta. Download the experimental Windows preview and follow the setup guide.">
-<meta name="theme-color" content="#082440">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Agentic Sims | Free Sims 4 AI Chat Mod Powered by Voxta">
-<meta property="og:description" content="Talk to your Sims with Agentic Sims, a free Sims 4 AI conversation mod powered by Voxta. Download the experimental Windows preview and follow the setup guide.">
-<meta property="og:url" content="https://seeingterra.github.io/agentic-sims/">
-<meta property="og:image" content="https://seeingterra.github.io/agentic-sims/assets/share.png">
-<link rel="canonical" href="https://seeingterra.github.io/agentic-sims/">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agentic Sims: write one sentence, meet someone new</title>
+<meta name="description" content="One sentence becomes a character with a face, a voice, a secret and a life in The Sims 4. Agentic Sims 0.4 early access is coming very soon.">
+<meta name="theme-color" content="#1b2734">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://agenticsims.app/">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Agentic Sims">
 <meta property="og:locale" content="en_US">
+<meta property="og:title" content="Imagine someone.">
+<meta property="og:description" content="One sentence becomes a character with a face, a voice, a secret and a life. Agentic Sims 0.4 early access is coming very soon.">
+<meta property="og:url" content="https://agenticsims.app/">
+<meta property="og:image" content="https://agenticsims.app/assets/share-040.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Agentic Sims, the AI gaming suite: Sims talking together in The Sims 4">
-<meta name="twitter:title" content="Agentic Sims | Free Sims 4 AI Chat Mod Powered by Voxta">
-<meta name="twitter:description" content="Talk to your Sims with Agentic Sims, a free Sims 4 AI conversation mod powered by Voxta. Download the experimental Windows preview and follow the setup guide.">
-<meta name="twitter:image" content="https://seeingterra.github.io/agentic-sims/assets/share.png">
-<meta name="twitter:image:alt" content="Agentic Sims, the AI gaming suite: Sims talking together in The Sims 4">
+<meta property="og:image:alt" content="Siobhan, a character made in Agentic Sims, winks beside the words: She knows. You imagined her.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="sitemap" type="application/xml" href="sitemap.xml">
-
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
-<link rel="stylesheet" href="styles.css?v=1fb6413fc3">
-<script src="script.js?v=b0cff33629" defer></script>
+<link rel="preload" href="assets/fonts/inter-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="film/driver.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=b81bdc1688">
+<script src="script.js?v=3a36efcf50" defer></script>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://seeingterra.github.io/agentic-sims/#website",
-      "url": "https://seeingterra.github.io/agentic-sims/",
-      "name": "Agentic Sims",
-      "inLanguage": "en"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://seeingterra.github.io/agentic-sims/#webpage",
-      "url": "https://seeingterra.github.io/agentic-sims/",
-      "name": "Agentic Sims | Free Sims 4 AI Chat Mod Powered by Voxta",
-      "description": "Talk to your Sims with Agentic Sims, a free Sims 4 AI conversation mod powered by Voxta. Download the experimental Windows preview and follow the setup guide.",
-      "isPartOf": {
-        "@id": "https://seeingterra.github.io/agentic-sims/#website"
-      },
-      "about": {
-        "@id": "https://seeingterra.github.io/agentic-sims/#software"
-      },
-      "inLanguage": "en",
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://seeingterra.github.io/agentic-sims/assets/share.png",
-        "width": 1200,
-        "height": 630
-      }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://seeingterra.github.io/agentic-sims/#software",
-      "name": "Agentic Sims",
-      "url": "https://seeingterra.github.io/agentic-sims/",
-      "applicationCategory": "GameApplication",
-      "operatingSystem": "Windows 10, Windows 11",
-      "description": "Free experimental AI conversation mod and desktop companion for The Sims 4, powered by a separate Voxta server. Pre-release test build; use a spare save.",
-      "softwareRequirements": "The Sims 4 and a separately configured Voxta server. AI provider costs may apply.",
-      "downloadUrl": "https://github.com/seeingterra/agentic-sims/releases/latest/download/Agentic-Sims.zip",
-      "releaseNotes": "https://github.com/seeingterra/agentic-sims/releases",
-      "screenshot": "https://seeingterra.github.io/agentic-sims/assets/ingame-chat.webp",
-      "image": "https://seeingterra.github.io/agentic-sims/assets/share.png",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "url": "https://seeingterra.github.io/agentic-sims/#download"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "seeingterra",
-        "url": "https://github.com/seeingterra"
-      },
-      "sameAs": [
-        "https://github.com/seeingterra/agentic-sims",
-        "https://www.patreon.com/starmoose/"
-      ]
-    }
-  ]
-}
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://agenticsims.app/#website","url":"https://agenticsims.app/","name":"Agentic Sims","alternateName":"Agentic Simulations","inLanguage":"en"},
+{"@type":"SoftwareApplication","@id":"https://agenticsims.app/#software","name":"Agentic Sims","url":"https://agenticsims.app/","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11",
+"description":"An independent Windows app that gives game characters a mind, a voice and a memory. Works with The Sims 4. Version 0.4 early access is coming very soon.",
+"softwareRequirements":"The Sims 4 on a Windows PC. AI provider costs may apply if you choose an online AI service.",
+"image":"https://agenticsims.app/assets/share-040.jpg","author":{"@type":"Person","name":"starmoose","url":"https://www.patreon.com/starmoose/"}}
+]}
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="top">
- <div class="wrap nav-row">
-  <a class="brand" href="#top" aria-label="Agentic Sims home">
-   <img src="assets/mark.svg" alt="" width="26" height="26">
-   <span>Agentic <span class="sims">Sims</span></span>
-  </a>
-  <nav aria-label="Sections">
-   <a href="#features">Features</a>
-   <a href="#mods">Mods</a>
-   <a href="#tour">Tour</a>
-   <a href="#roadmap">Roadmap</a>
-   <a href="#voxta">Voxta</a>
-   <a href="#download">Setup guide</a>
-   <a href="#faq">FAQ</a>
-  </nav>
-  <a class="btn btn-hero btn-small" href="#download">Download</a>
- </div>
+<header class="nav">
+ <a class="brand" href="./" aria-label="Agentic Sims, home"><img src="assets/mark.svg" alt="" width="28" height="28"><span>Agentic Sims</span></a>
+ <nav aria-label="Main">
+  <a href="#wren">Meet Wren</a>
+  <a href="#when">What’s coming</a>
+  <a href="#faq">Questions</a>
+ </nav>
+ <a class="button glass small" href="#when">Tell me first</a>
 </header>
 
 <main id="main">
 
-
-<!-- Hero -->
-<section class="hero">
- <div class="stars" aria-hidden="true"></div>
- <div class="wrap hero-grid">
-  <div class="hero-copy reveal">
-   <p class="product-pill">AI gaming suite</p>
-   <p class="eyebrow eyebrow-light">A free AI conversation mod for The Sims 4 · powered by Voxta</p>
-   <h1>Your Sims,<br>with a voice<br><span class="accent">of their own.</span></h1>
-   <p class="lede">Click a Sim, choose Live Chat, and just talk, out loud if you like. They answer in their own voice, laugh at your jokes, remember last Tuesday, and when you say <em>"let's grab a bite"</em>, they actually walk you to the kitchen. Or the café across town.</p>
-   <div class="cta-row">
-    <a class="btn btn-hero" href="#download">
-     <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5V15M7 10.5l5 5 5-5M4.5 20h15"/></svg>
-     Try the test build
-    </a>
-    <a class="btn btn-ghost" href="#tour">Take the tour</a>
-   </div>
-   <p class="fine">Pre-release test build · Windows 10 or 11 · Works with <a href="https://voxta.ai/?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=hero" rel="noopener" target="_blank">Voxta</a></p>
+<!-- One sentence, and somebody is there. -->
+<section class="hero" id="top" data-tone="dark" data-who="driver" aria-labelledby="hero-title">
+ <div class="stage" aria-hidden="true">
+  <div class="scene on" data-scene="driver"><img src="film/driver.webp" alt="" width="1600" height="900" fetchpriority="high"></div>
+  <div class="scene" data-scene="chess"></div>
+  <div class="scene" data-scene="granny"></div>
+  <div class="scene" data-scene="moon"></div>
+  <div class="scene" data-scene="vampire"></div>
+ </div>
+ <div class="hero-words">
+  <h1 id="hero-title">Imagine someone.</h1>
+  <p class="lead">Write one sentence. They arrive with a face, a voice, a secret, and a life of their own in The Sims 4.</p>
+  <div class="prompt">
+   <p class="sentence"><span id="sentence">A night bus driver who writes songs</span><i class="caret" aria-hidden="true"></i></p>
+   <p class="secret" id="secret"><b>Siobhan.</b> She keeps a notebook of lyrics, and fears the passengers will find out.</p>
   </div>
-  <div class="hero-art hero-art-game reveal" aria-hidden="true">
-   <div class="halo"></div>
-   <img class="hero-shot" src="assets/ingame-chat.webp" alt="Agentic Sims Live Chat beside two Sims talking in The Sims 4" fetchpriority="high" decoding="async" width="1920" height="1000">
-   <div class="hero-panel-wrap"><img class="hero-panel float" src="assets/panel-chat.webp" alt="" width="440" height="740"></div>
+  <fieldset class="faces">
+   <legend>Meet someone</legend>
+   <label><input type="radio" name="who" value="driver" checked><img src="assets/faces/driver.webp" alt="A night bus driver who writes songs" width="60" height="60"></label>
+   <label><input type="radio" name="who" value="chess"><img src="assets/faces/chess.webp" alt="The loudest kid in the chess club" width="60" height="60"></label>
+   <label><input type="radio" name="who" value="granny"><img src="assets/faces/granny.webp" alt="A grandmother with a racing bike" width="60" height="60"></label>
+   <label><input type="radio" name="who" value="moon"><img src="assets/faces/moon.webp" alt="A gardener who talks to the moon" width="60" height="60"></label>
+   <label><input type="radio" name="who" value="vampire"><img src="assets/faces/vampire.webp" alt="A vampire who faints at the sight of blood" width="60" height="60"></label>
+  </fieldset>
+  <div class="actions">
+   <a class="button main" href="film/teaser.mp4" data-film="teaser">Watch the film</a>
+   <p class="soon">Agentic Sims 0.4<br>Early access is coming very soon. <a href="#when">Tell me first</a></p>
   </div>
  </div>
- <div class="wrap trust reveal">
-  <div><strong>One click</strong><span>Setup finds your game and installs everything</span></div>
-  <div><strong>Hands off your saves</strong><span>Setup never edits them. While testing, play on a copy</span></div>
-  <div><strong>Runs on your PC</strong><span>Talks to your own Voxta, nowhere else</span></div>
-  <div><strong>Free to play</strong><span>No limits on chats or households</span></div>
+ <p class="honest">Made in Agentic Sims: Creator Studio. Pre-release footage.</p>
+ <button class="pause" type="button" data-pause hidden><span>Pause</span></button>
+</section>
+
+<!-- Wren -->
+<section class="wren" id="wren" aria-labelledby="wren-title">
+ <div class="wide two">
+  <h2 id="wren-title">Then let them talk.</h2>
+  <p>This is Wren. She bakes bread, she chats with every loaf, and there is one animal we do not mention in her kitchen.</p>
+ </div>
+ <figure class="film">
+  <video id="wren-film" src="film/wren.mp4" poster="film/wren.webp" width="1600" height="900" preload="none" playsinline controls>
+   <track kind="captions" src="film/wren.vtt" srclang="en" label="English" default>
+  </video>
+  <button class="button main start" type="button" data-start="wren-film" hidden>Hear Wren</button>
+  <figcaption>Wren is an AI character with an AI voice, made on a home PC. Pre-release footage; things will change. <a href="#small-print">Who made what</a></figcaption>
+ </figure>
+</section>
+
+<!-- Creator Studio -->
+<section class="studio" id="studio" aria-labelledby="studio-title">
+ <div class="wide two">
+  <h2 id="studio-title">Make them yours.</h2>
+  <p>Clothes, colours, skin, light, the room they stand in. Creator Studio changes it while you watch. Imagine as many people as you like. There is no limit, and it isn’t a paid extra.</p>
+ </div>
+ <figure class="film">
+  <video data-ambient src="film/studio.mp4" poster="film/studio.webp" width="1600" height="900" preload="none" muted loop playsinline aria-label="Creator Studio: Siobhan gets a new jacket, a turquoise jumper, new light and new places to stand."></video>
+  <button class="pause" type="button" data-pause hidden><span>Pause</span></button>
+ </figure>
+</section>
+
+<!-- Hold on -->
+<section class="hold" id="hold" aria-labelledby="hold-title">
+ <video data-ambient src="film/hug.mp4" poster="film/hug.webp" width="1600" height="900" preload="none" muted playsinline aria-label="Marta, Siobhan and a girl from the chess club share a hug under northern lights."></video>
+ <div class="hold-words">
+  <h2 id="hold-title">Hands that really hold.</h2>
+  <p>A hug has weight. Shoulders sink, somebody leans in, and a grandmother is never the first to let go. We built our own movement engine for that: the Agentic Animation Framework.</p>
  </div>
 </section>
 
-<!-- Feature news: what's new in this release, right below the hero -->
-<section class="feature-news" aria-labelledby="feature-news-title">
- <div class="wrap feature-news-card reveal">
-  <figure class="feature-news-shot"><img src="assets/ingame-group-chat.webp" alt="In game: a Live Chat group chat with Juliette and Brytani at a cafe" width="1600" height="900" loading="lazy" decoding="async"></figure>
-  <div class="feature-news-copy">
-   <p class="splash-tag"><span>New in 0.3.19</span> Group chats &amp; a living world</p>
-   <h2 id="feature-news-title">Everyone pulls up a chair.</h2>
-   <p>Invite anyone nearby into your Live Chat: they walk over, everyone takes turns to talk, and the group sits, orders and plays together. And with early access, your world lives on its own: Sims look after themselves, seek each other out and come over to see you.</p>
-   <ul class="splash-pills"><li>Group chats</li><li>Same table, same plans</li><li>Living world engine</li><li>Personality that grows</li></ul>
-   <div class="splash-cta">
-    <a class="btn btn-hero" href="#download">Download free</a>
-    <a class="btn feature-news-ghost" href="https://www.patreon.com/starmoose/membership" rel="noopener">Get early access on Patreon</a>
-   </div>
-   <p class="feature-news-note">Every gameplay feature is free for everyone after its early-access period.</p>
+<!-- One evening on her phone -->
+<section class="phone" id="phone" aria-labelledby="phone-title">
+ <div class="wide phone-grid">
+  <div class="phone-story">
+   <h2 id="phone-title">One evening on Siobhan’s phone.</h2>
+   <ol>
+    <li data-shot="c00"><h3>She shares one line from her notebook.</h3><p>It’s her first post on SimoStory, the town’s own social app. She has three followers.</p>
+     <img src="assets/phone/c00.webp" alt="Her post: The streetlights bleed into the rain while we wait for a stop that never comes." width="660" height="1290" loading="lazy"></li>
+    <li data-shot="c11"><h3>The town wakes up.</h3><p>Arthur says the moon sees the same rain. By the end of the night, 173 people follow her.</p>
+     <img src="assets/phone/c11.webp" alt="The same post with 214 hearts and comments from Arthur, Sora, Rossi and Marta." width="660" height="1290" loading="lazy"></li>
+    <li data-shot="d2"><h3>Marta knows.</h3><p>“I only write bus routes, Marta. I swear.” Marta isn’t buying it.</p>
+     <img src="assets/phone/d2.webp" alt="Marta's reply: Drop the poetry and get the bus moving. I know your secret." width="660" height="1290" loading="lazy"></li>
+    <li data-shot="e0"><h3>Then an unknown number rings.</h3><p>We don’t know who it is either. You’ll have to pick up.</p>
+     <img src="assets/phone/e0.webp" alt="An unknown number is calling Siobhan's phone." width="660" height="1290" loading="lazy"></li>
+   </ol>
+   <p class="note">Real screens from the Agentic Sims phone. The posts and texts were written by the characters’ own AI on a home PC. We picked our favourite takes.</p>
   </div>
+  <div class="phone-hold" aria-hidden="true"></div>
  </div>
 </section>
 
-<!-- Roadmap: long-term plans and what supporters get first -->
-<section class="roadmap" id="roadmap" aria-labelledby="roadmap-title">
- <div class="wrap">
-  <div class="rm-head reveal">
-   <p class="eyebrow">Roadmap</p>
-   <h2 id="roadmap-title">Where Agentic Sims is going</h2>
-   <p class="rm-lead">A living world that keeps getting richer. Supporters on Patreon play new features first and help decide what comes next. Every gameplay feature becomes free for everyone after its early-access period.</p>
-  </div>
-  <div class="rm-grid">
-   <div class="rm-col rm-now reveal">
-    <div class="rm-col-head"><span class="rm-dot" aria-hidden="true"></span><h3>Now</h3><p>Just arrived, and getting better</p></div>
-    <ul>
-      <li><div class="rm-item-head"><strong>Snappier replies</strong><span class="rm-tag rm-new">New in 0.3.21</span><span class="rm-tag rm-free">Free for everyone</span></div><p>Sims start answering sooner, and their voices start speaking the moment the first sentence is ready.</p></li>
-      <li><div class="rm-item-head"><strong>Sims who follow through</strong><span class="rm-tag rm-new">New in 0.3.21</span><span class="rm-tag rm-free">Free for everyone</span></div><p>They know when something they started is actually done, and talk about it like it happened.</p></li>
-      <li><div class="rm-item-head"><strong>Busy places that just work</strong><span class="rm-tag rm-free">Free for everyone</span></div><p>Restaurants, shops, parks and parties full of Sims stay smooth, with the right things to do in each place.</p></li>
-      <li><div class="rm-item-head"><strong>See who lives their own life</strong><span class="rm-tag rm-new">New in 0.3.21</span><span class="rm-tag rm-ea">Patreon early access first</span></div><p>A blue plumbob over Sims living on their own, pulsing while they think or act.</p></li>
-    </ul>
-   </div>
-   <div class="rm-col rm-next reveal">
-    <div class="rm-col-head"><span class="rm-dot" aria-hidden="true"></span><h3>Next</h3><p>Coming after that</p></div>
-    <ul>
-      <li><div class="rm-item-head"><strong>Every relationship understood</strong><span class="rm-tag rm-free">Free for everyone</span></div><p>Frenemies, exes, crushes, coworkers, family: Sims know exactly where they stand with everyone.</p></li>
-      <li><div class="rm-item-head"><strong>A world that talks</strong><span class="rm-tag rm-ea">Patreon early access first</span></div><p>Sims chatting around you speak real lines instead of Simlish, and you can nudge what they talk about.</p></li>
-      <li><div class="rm-item-head"><strong>Read their mind</strong><span class="rm-tag rm-ea">Patreon early access first</span></div><p>Peek at a Sim's current goal, feeling and inner thoughts, whenever you're curious. Never in your way.</p></li>
-    </ul>
-   </div>
-   <div class="rm-col rm-later reveal">
-    <div class="rm-col-head"><span class="rm-dot" aria-hidden="true"></span><h3>On the horizon</h3><p>The big ideas we are building toward</p></div>
-    <ul>
-      <li><div class="rm-item-head"><strong>Storyteller: a second way to play</strong><span class="rm-tag rm-free">Free for everyone</span></div><p>Switch between Live Chat as your Sim and Storyteller: tell the world's story from above, set up scenes and watch your Sims play them out.</p></li>
-      <li><div class="rm-item-head"><strong>Household Chronicle</strong><span class="rm-tag rm-ea">Patreon early access first</span></div><p>An illustrated storybook of your household, written from what really happened: firsts, fights, weddings and quotes.</p></li>
-      <li><div class="rm-item-head"><strong>Gossip that travels</strong><span class="rm-tag rm-ea">Patreon early access first</span></div><p>News spreads from Sim to Sim, a little different each time it is told. Sims react to what they heard.</p></li>
-      <li><div class="rm-item-head"><strong>Dreams</strong><span class="rm-tag rm-ea">Patreon early access first</span></div><p>At night Sims dream about their day, and the dream colours their mood and wishes the next morning.</p></li>
-      <li><div class="rm-item-head"><strong>Big moments as scenes</strong><span class="rm-tag rm-ea">Patreon early access first</span></div><p>Proposals, break-ups and reunions play out as short scenes with voices, camera and animation.</p></li>
-      <li><div class="rm-item-head"><strong>Your Sims text your phone</strong><span class="rm-tag rm-ea">Patreon early access first</span></div><p>When something big happens, they message you on your real phone, and you can text back.</p></li>
-    </ul>
-   </div>
-  </div>
-  <div class="rm-cta reveal">
-   <div><strong>Want it sooner?</strong> Get early access, vote on what's next and talk with us while it's being built.</div>
-   <a class="btn btn-hero" href="https://www.patreon.com/starmoose/membership" rel="noopener">Get early access on Patreon</a>
-  </div>
-  <p class="rm-note">Plans, not promises: the order may change as we learn what players love. Every gameplay feature is free for everyone after its early-access period.</p>
+<!-- Life goes on -->
+<section class="life" id="life" aria-labelledby="life-title">
+ <div class="wide">
+  <h2 id="life-title">Look away. Life goes on.</h2>
+  <ul>
+   <li>Hungry? They work out dinner, by mood and by money.</li>
+   <li>A row cools slowly, and somebody has to say sorry.</li>
+   <li>They redecorate, and pay for it. In your home, they ask first.</li>
+   <li>They bring up their own news. The new job. The old grudge.</li>
+   <li>When someone dies, the people who loved them feel it.</li>
+  </ul>
+  <p class="after">And if it all gets too peaceful, be the Storyteller. Give one little nudge, then see what they make of it.</p>
  </div>
 </section>
 
-
-<!-- Live Chat -->
-<section class="section" id="features">
- <div class="wrap split">
-  <div class="split-copy reveal">
-   <p class="eyebrow">Live Chat</p>
-   <h2>Talk to any Sim, right inside your game.</h2>
-   <p>A friendly panel sits beside your game and stays out of the way. Type, or just talk: turn on the microphone and chat the way you would with a friend. They hear you finish your sentence, answer in a voice that fits them, and the panel glows softly while they speak.</p>
-   <ul class="ticks">
-    <li>Hands-free voice chat, with interrupting if you want it.</li>
-    <li>Pop over in person, give them a ring, or send a text.</li>
-    <li>Dock it, float it, or shrink it to a single line with mute buttons.</li>
-    <li>Agree on a plan and watch it happen in the game.</li>
-   </ul>
+<!-- Where it runs -->
+<section class="runs" id="runs" aria-labelledby="runs-title">
+ <div class="wide">
+  <div class="two">
+   <h2 id="runs-title">At home on your PC.</h2>
+   <p>Version 0.4 stands on its own feet. Minds, voices and pictures can run on your own graphics card, in a size that suits it. Rather use an AI account you already have? Mix and match. And Voxta, where our story began, stays a first-class choice.</p>
   </div>
-  <div class="stage reveal">
-   <div class="world" aria-hidden="true"></div>
-   <img class="stage-panel" src="assets/panel-typing.webp" alt="The Live Chat panel: a conversation with Alex Rivera, who is typing a reply." width="440" height="740" loading="lazy">
-   <img class="stage-mini" src="assets/panel-collapsed.webp" alt="The panel minimized to one line, showing an unread reply." width="440" height="72" loading="lazy">
-  </div>
- </div>
-</section>
-
-<!-- Feature cards -->
-<section class="section section-tint">
- <div class="wrap">
-  <div class="section-head reveal">
-   <p class="eyebrow">Everything a conversation needs</p>
-   <h2>Sims who feel like someone.</h2>
-  </div>
-  <div class="cards">
-   <article class="card reveal">
-    <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 6.2L20 11l-6.2 1.8L12 19l-1.8-6.2L4 11l6.2-1.8z"/></svg></div>
-    <h3>A personality from their life</h3>
-    <p>Each Sim gets a Voxta character built from their age, traits and what the game has seen. Or link one you already made.</p>
-   </article>
-   <article class="card reveal">
-    <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12H7l2.5-7L14 19l2.5-7h5"/></svg></div>
-    <h3>Aware of how they feel</h3>
-    <p>Mood, needs, wants and your history together go into every reply. A hungry Sim won't just tell you they're starving: they'll suggest cooking something, or dinner out.</p>
-   </article>
-   <article class="card reveal">
-    <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h10a4.5 4.5 0 014.5 4.5A4 4 0 0114.5 15h-5a4 4 0 01-7-2.5A4.5 4.5 0 017 8zM7.5 10.8v3.4M5.8 12.5h3.4"/></svg></div>
-    <h3>Words become actions</h3>
-    <p>Say yes to a game of chess, a bench in the park or a meal, and the two of you actually do it, together. It uses what your game really offers, mods included.</p>
-   </article>
-   <article class="card reveal">
-    <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20c-7-5-9-8.5-9-11.5A4.5 4.5 0 0112 7a4.5 4.5 0 019 1.5c0 3-2 6.5-9 11.5z"/></svg></div>
-    <h3>Little gestures</h3>
-    <p>A laugh, a smile, a hug. Sims can react with small animations while you talk. Pack animations can be added too.</p>
-   </article>
-   <article class="card reveal">
-    <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h13v15H7a2 2 0 00-2 2zM9 8h5M9 11.5h5"/></svg></div>
-    <h3>Their story, kept</h3>
-    <p>Write a backstory yourself and watch life chapters build up as things happen in your game. Chats pick up where you left off.</p>
-   </article>
-   <article class="card reveal">
-    <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 2.5h7a2 2 0 012 2v15a2 2 0 01-2 2h-7a2 2 0 01-2-2v-15a2 2 0 012-2zM11 18.5h2"/></svg></div>
-    <h3>Remote Sims</h3>
-    <p>Check in on your household from your phone through Voxta: needs, plans and a quick chat, with you approving anything they do.</p>
-   </article>
-   <article class="card reveal">
-    <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5a3 3 0 013 3v5a3 3 0 01-6 0v-5a3 3 0 013-3zM5.5 11.5a6.5 6.5 0 0013 0M12 18v3"/></svg></div>
-    <h3>A voice that fits</h3>
-    <p>Every Sim can get a voice of their own, in a realistic range for who they are. They can laugh or sigh mid-sentence on voices that support it.</p>
-   </article>
-   <article class="card reveal">
-    <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h3l1.5 4.5-2 1.5c1.1 2.4 2.6 3.9 5 5l1.5-2 4.5 1.5v3a2.5 2.5 0 01-2.5 2.5C10 19.5 4.5 14 4.5 6A2.5 2.5 0 017 3.5z"/></svg></div>
-    <h3>Call, text or invite over</h3>
-    <p>Someone across town? Give them a ring (yes, it rings), text them, or invite them over. Visitors at your door are welcomed in, so they can join you in the kitchen.</p>
-   </article>
-   <article class="card reveal">
-    <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0113 0c0 4.8-6.5 11-6.5 11zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg></div>
-    <h3>Go places together</h3>
-    <p>"Want to grab a coffee?" A Sim can suggest a real café, park or bar in your world. Say yes, and you travel there together and pick up the conversation where you left off.</p>
-   </article>
+  <ul class="services" aria-label="Services you can connect">
+   <li><img src="assets/logos/voxta.webp" alt="" width="44" height="44" loading="lazy">Voxta</li>
+   <li><img src="assets/logos/kyma.webp" alt="" width="44" height="44" loading="lazy">Kyma</li>
+   <li><img src="assets/logos/elevenlabs.webp" alt="" width="44" height="44" loading="lazy">ElevenLabs</li>
+   <li><img src="assets/logos/openrouter.webp" alt="" width="44" height="44" loading="lazy">OpenRouter</li>
+   <li><img src="assets/logos/ollama.webp" alt="" width="44" height="44" loading="lazy">Ollama</li>
+   <li><img src="assets/logos/lmstudio.webp" alt="" width="44" height="44" loading="lazy">LM Studio</li>
+   <li><img src="assets/logos/koboldcpp.webp" alt="" width="44" height="44" loading="lazy">KoboldCpp</li>
+  </ul>
+  <div class="facts">
+   <p><b>Your chats live with you.</b> They are stored encrypted on your PC. If you choose an online AI, it sees what the conversation needs.</p>
+   <p><b>No account with us.</b> Install it, open it, say hello.</p>
+   <p><b>No surprise bills.</b> On your own PC there’s no fee per chat. Online services set their own prices, and we show an estimate first.</p>
   </div>
  </div>
 </section>
 
-<!-- Why it's different -->
-<section class="section" id="different">
- <div class="wrap">
-  <div class="section-head reveal">
-   <p class="eyebrow">What makes it different</p>
-   <h2>Not a chatbot next to your game. A Sim who lives in it.</h2>
-   <p class="section-sub">There are lovely AI ideas for The Sims out there, and we cheer them on. Agentic Sims takes a slightly different road: everything a Sim says is rooted in your actual game, and what you agree on happens there.</p>
+<!-- When -->
+<section class="when" id="when" aria-labelledby="when-title">
+ <div class="wide when-grid">
+  <div>
+   <h2 id="when-title">Very soon.</h2>
+   <p class="lead">We could put a countdown here. We’d rather put the time into Marta’s knees.</p>
+   <a class="button main" href="https://www.patreon.com/starmoose/" rel="noopener">Tell me first, on Patreon</a>
+   <p class="note">Joining is free. We post it there the moment 0.4 opens, and Patreon can email you. This website never asks for your address.</p>
   </div>
-  <div class="cards">
-   <article class="card reveal">
-    <h3>It all comes from your save</h3>
-    <p>Their traits, mood, needs, relationships, skills, career and where they are right now. Load an earlier save and they don't remember the future.</p>
-   </article>
-   <article class="card reveal">
-    <h3>They follow the game's rules</h3>
-    <p>Actions go through the game's own checks, guests are welcomed in properly, and nothing you queued yourself gets pushed aside.</p>
-   </article>
-   <article class="card reveal">
-    <h3>Your AI, your choice</h3>
-    <p>Built on <a href="https://voxta.ai/?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=different" rel="noopener" target="_blank">Voxta</a>: start in the cloud, or run models and voices entirely on your own PC. No account with us, ever.</p>
-   </article>
-  </div>
- </div>
-</section>
-
-<!-- Mod support -->
-<section class="section" id="mods">
- <div class="wrap">
-  <div class="section-head reveal">
-   <p class="eyebrow">Mod support</p>
-   <h2>Plays well with the mods you love.</h2>
-   <p class="section-sub">Agentic Sims works with what's already in your game. It never changes or ships other mods; you install them yourself.</p>
-  </div>
-  <div class="mod-grid">
-   <article class="mod-card reveal">
-    <span class="tag tag-free">Available to everyone</span>
-    <h3>Interactions from your mods</h3>
-    <p>When a Sim agrees to do something, it picks from the interactions your game actually offers right now, including ones added by mods you've installed. Don't want one used? Switch it off in <strong>Game &amp; preferences</strong>.</p>
-   </article>
-   <article class="mod-card reveal">
-    <span class="tag tag-free">Available to everyone</span>
-    <h3>Animation packs</h3>
-    <p>Sims can laugh, smile, flirt or hug as they talk. Animations from popular packs can be added as simple data, without touching code. <em>Experimental.</em></p>
-   </article>
-   <article class="mod-card mod-card-wide reveal">
-    <span class="tag">Preview feature</span>
-    <h3>Context from popular gameplay mods</h3>
-    <p>With these installed, conversations can pick up on what the mod shows in your game. Each one is <strong>off until you switch it on</strong>, and Agentic Sims only reads what the mod displays. It's a preview feature: supporters can try it early, and it opens to everyone after its preview period.</p>
-    <ul class="mod-list">
-     <li><strong>MC Command Center</strong><span>Recognises MCCC and uses what it shows to keep the actions Sims pick in line with your setup.</span></li>
-     <li><strong>WonderfulWhims</strong><span>Personality and relationship details feed into how Sims talk to you.</span></li>
-     <li><strong>Lumpinou's RPO</strong><span>Family and relationship details become part of the conversation.</span></li>
-     <li><strong>Healthcare Redux</strong><span>Sims know about their (fictional) illnesses and the care available.</span></li>
-     <li><strong>WickedWhims <span class="tag tag-adult">18+ · opt-in</span></strong><span>Adult relationship context for adult Sims only. Nothing explicit is ever done automatically.</span></li>
-     <li><strong>Basemental <span class="tag tag-adult">18+ · opt-in</span></strong><span>Mood and needs context for adult Sims only. Substance use is never automated.</span></li>
-    </ul>
-    <p class="mod-note">18+ integrations need a separate switch and only apply to Sims the game confirms are adults. Mod names belong to their creators; Agentic Sims isn't affiliated with them.</p>
-   </article>
-  </div>
- </div>
-</section>
-
-<!-- Tour -->
-<section class="section" id="tour">
- <div class="wrap">
-  <div class="section-head reveal">
-   <p class="eyebrow">Take the tour</p>
-   <h2>Made to feel at home in your game.</h2>
-   <p class="section-sub">Real screens from the game and the app. The game shots come from a test session; the app shots use a made-up household.</p>
-  </div>
-  <div class="tour reveal">
-   <div class="tabs" role="tablist" aria-label="Screens">
-    <button role="tab" aria-selected="true" aria-controls="shot" data-src="assets/ingame-chat.webp" data-kind="app" data-alt="In game: the Live Chat panel beside two Sims talking on a street at night." data-caption="In game: a prickly Sim with opinions. The panel sits beside the action.">In game</button>
-    <button role="tab" aria-selected="false" aria-controls="shot" data-src="assets/ingame-needs.webp" data-kind="app" data-alt="In game: the Needs tab showing needs, wants and the relationship with the Sim." data-caption="Needs, wants and your relationship, live from the game.">Needs</button>
-    <button role="tab" aria-selected="false" aria-controls="shot" data-src="assets/ingame-group-chat.webp" data-kind="app" data-alt="In game: a group chat in Live Chat with two Sims at a cafe." data-caption="Group chat: invite anyone nearby, and everyone talks, sits and orders together.">Group chat</button>
-    <button role="tab" aria-selected="false" aria-controls="shot" data-src="assets/ingame-crowd.webp" data-kind="app" data-alt="In game: a crowd of Sims at a cafe gathering and chatting on their own." data-caption="Sims living their own lives seek each other out, and a group conversation forms.">Living world</button>
-    <button role="tab" aria-selected="false" aria-controls="shot" data-src="assets/ingame-phone-app.webp" data-kind="app" data-alt="In game: the Agentic Sims app on the Sim's phone." data-caption="Agentic Sims lives on your Sim's phone too: call or text anyone in your world.">Phone</button>
-    <button role="tab" aria-selected="false" aria-controls="shot" data-src="assets/panel-sims.webp" data-kind="panel" data-alt="The Sims tab listing everyone in the household." data-caption="Everyone in your world. Start a chat or switch their independence on.">Sims</button>
-    <button role="tab" aria-selected="false" aria-controls="shot" data-src="assets/ingame-personality.webp" data-kind="app" data-alt="In game: the Personality tab with the Voxta character, time awareness and backstory." data-caption="Pick their Voxta character, write a backstory, decide if they know the real time.">Personality</button>
-    <button role="tab" aria-selected="false" aria-controls="shot" data-src="assets/app-home.webp" data-kind="app" data-alt="The Agentic Sims control center home screen." data-caption="The control center: your world, your Sims and your connections in one place.">Control center</button>
-    <button role="tab" aria-selected="false" aria-controls="shot" data-src="assets/app-sim.webp" data-kind="app" data-alt="A Sim's page in the control center." data-caption="Every Sim has a page for their personality and independence.">Sim studio</button>
-    <button role="tab" aria-selected="false" aria-controls="shot" data-src="assets/app-setup.webp" data-kind="app" data-alt="Setup installing Agentic Sims with a progress bar." data-caption="Setup shows real progress and puts everything back if something fails.">Setup</button>
-   </div>
-   <figure class="viewer" id="shot" role="tabpanel" data-kind="app">
-    <div class="world" aria-hidden="true"></div>
-    <img src="assets/ingame-chat.webp" alt="In game: the Live Chat panel beside two Sims talking on a street at night." width="1920" height="1000" loading="lazy">
-    <figcaption>In game: a prickly Sim with opinions. The panel sits beside the action.</figcaption>
-   </figure>
-  </div>
- </div>
-</section>
-
-<!-- How it works -->
-<section class="section section-night" id="how">
- <div class="wrap">
-  <div class="section-head reveal">
-   <p class="eyebrow eyebrow-light">How it works</p>
-   <h2>Three steps. No fiddling.</h2>
-  </div>
-  <ol class="steps">
-   <li class="step reveal"><span class="num">1</span><h3>Download and extract</h3><p>Save and quit The Sims 4, then extract the whole ZIP into a new folder.</p></li>
-   <li class="step reveal"><span class="num">2</span><h3>Run setup</h3><p>It finds your game and any earlier version, backs up your settings and installs with one click.</p></li>
-   <li class="step reveal"><span class="num">3</span><h3>Connect and talk</h3><p>Pair with Voxta once, start your game, click a Sim and choose Live Chat.</p></li>
+  <ol>
+   <li><h3>First, 0.4 early access</h3><p>Members on Patreon go first, and help us find what still squeaks.</p></li>
+   <li><h3>Then, 0.4 for everyone</h3><p>We plan on two to four weeks later. A free download.</p></li>
+   <li><h3>After that, more worlds</h3><p>Support for inZOI is in the works. It’ll come when it’s good.</p></li>
   </ol>
-  <figure class="how-shot reveal">
-   <img src="assets/app-setup.webp" alt="Agentic Sims setup installing, at 64 percent, with a list of reassurances." width="1180" height="820" loading="lazy">
-  </figure>
-  <p class="needs reveal" id="faq-need"><strong>You'll also need</strong> The Sims 4 on a Windows PC, played windowed or in borderless mode, and <a href="https://voxta.ai/?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=how-it-works" rel="noopener" target="_blank">Voxta</a> running with the AI services you like. Agentic Sims connects to Voxta; Voxta does the talking. <a href="#download">See the full setup guide</a>.</p>
  </div>
+ <div class="wide posts" id="posts" hidden></div>
+ <aside class="wide playing" id="download">
+  <h3>Already playing?</h3>
+  <p>Version 0.3 keeps working, and its download stays up. If you’re new, we’d wait for 0.4. It’s a very different beginning, and it’s close.</p>
+  <a class="button glass" href="guide.html">Open the 0.3 guide</a>
+ </aside>
 </section>
 
-<!-- Voxta setups -->
-<section class="section section-tint" id="voxta">
- <div class="wrap">
-  <div class="section-head reveal">
-   <p class="eyebrow">Powered by Voxta</p>
-   <h2>Start free in the cloud. Go fully local when you're hooked.</h2>
-   <p class="section-sub">Agentic Sims is free, and your Sims are only as good as the AI behind them. Voxta runs that AI, and you choose where it lives.</p>
-  </div>
-  <div class="plans">
-   <article class="plan reveal">
-    <p class="plan-label">Try it</p>
-    <h3>Voxta Lite</h3>
-    <p class="plan-price">Free</p>
-    <ul class="ticks">
-     <li>Everything runs on Voxta Cloud, no GPU needed</li>
-     <li>850 credits to start, then 650 every month</li>
-     <li>Voxta Cloud's tuned default model and cloud voices</li>
-    </ul>
-    <p class="plan-note">Perfect for meeting your Sims for the first time.</p>
-    <a class="btn btn-quiet" href="https://portal.voxta.ai/downloads/voxta-server?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=plans-lite" rel="noopener" target="_blank">Get Voxta Lite</a>
-   </article>
-   <article class="plan plan-best reveal">
-    <p class="plan-label">Best with Agentic Sims</p>
-    <h3>Voxta subscription</h3>
-    <p class="plan-price">From $6 <span>a month</span></p>
-    <ul class="ticks">
-     <li><strong>The full Voxta Server:</strong> local AI on your own hardware and every Voxta module</li>
-     <li><strong>Play fully on your PC.</strong> Sign in once to install, then run every service locally: no cloud, no credits per reply</li>
-     <li>Choose any supported model and voice, local or cloud, and mix them</li>
-     <li>Monthly cloud credits too (2,750 on User, up to 110,000), rolling over for two months</li>
-    </ul>
-    <p class="plan-note">For long sessions, more privacy and your own choice of model and voices.</p>
-    <a class="btn btn-patreon" href="https://doc.voxta.ai/docs/cloud/plans?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=plans-subscription" rel="noopener" target="_blank">See Voxta plans</a>
-   </article>
-  </div>
-  <div class="compare-wrap reveal">
-   <table class="compare">
-    <caption>What each Voxta setup means for Agentic Sims</caption>
-    <thead><tr><th scope="col"></th><th scope="col">Voxta Lite</th><th scope="col">Voxta subscription</th></tr></thead>
-    <tbody>
-     <tr><th scope="row">Live Chat, actions and gestures</th><td>Yes</td><td>Yes</td></tr>
-     <tr><th scope="row">Where your Sims' AI runs</th><td>Voxta Cloud</td><td>Your PC, Voxta Cloud, or both</td></tr>
-     <tr><th scope="row">Play without the cloud</th><td>No</td><td>Yes, after a one-time online sign-in to install</td></tr>
-     <tr><th scope="row">Conversations stay on your PC</th><td>No, they go to Voxta Cloud</td><td>Yes, with local models and voices</td></tr>
-     <tr><th scope="row">Cost of a long chat</th><td>Uses credits</td><td>Nothing extra when local</td></tr>
-     <tr><th scope="row">Models and voices</th><td>Voxta Cloud's choices</td><td>Any supported local or cloud option</td></tr>
-     <tr><th scope="row">Voxta modules (memory, vision and more)</th><td>Cloud services</td><td>All modules</td></tr>
-     <tr><th scope="row">What you need</th><td>Any Windows PC</td><td>For local AI: a recent NVIDIA GPU with enough video memory</td></tr>
-    </tbody>
-   </table>
-   <p class="compare-note">Prices and credit amounts are Voxta's and may change; check <a href="https://doc.voxta.ai/docs/cloud/plans?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=plans-table" rel="noopener" target="_blank">Voxta's plans</a> for the latest. Agentic Sims isn't affiliated with Voxta.</p>
+<!-- Questions -->
+<section class="faq" id="faq" aria-labelledby="faq-title">
+ <div class="wide faq-grid">
+  <div><h2 id="faq-title">Fair questions.</h2><p>Need help with version 0.3? <a href="guide.html#faq">Its answers are here.</a></p></div>
+  <div class="answers">
+   <details><summary>When exactly is “very soon”?</summary><p>When it’s ready to be played. We don’t have a date to give you yet, so we won’t make one up. Join us for free on <a href="https://www.patreon.com/starmoose/" rel="noopener">Patreon</a> and you’ll hear it there first.</p></details>
+   <details><summary>Is it free?</summary><p>Agentic Sims is a free download, and so is making people from a sentence, as many as you like. Members on Patreon support the work and try new features early. If you choose an online AI service, that service may charge you.</p></details>
+   <details><summary>What will I need?</summary><p>Your own copy of The Sims 4 on a PC with Windows 10 or 11, played in a window or borderless. To run the AI at home you’ll want a good graphics card. Setup looks at what you have and suggests what fits. We’ll publish the exact numbers with the release.</p></details>
+   <details><summary>Is this what my game will look like?</summary><p>The people and places here were recorded in Creator Studio, the 3D studio inside the app. The phone screens are real. The running game has its own light and its own look, so expect a difference. We’ll show you the game itself too.</p></details>
+   <details><summary>What about Voxta?</summary><p>Still here, still loved. Version 0.3 works together with Voxta. Version 0.4 can also run your characters’ AI itself, side by side with Voxta, and you choose who does what.</p></details>
+   <details><summary>Is my save safe?</summary><p>Early software is early software. Keep a copy of your saves, and try new versions on a spare one. Yes, every time.</p></details>
+   <details><summary>Who is it for?</summary><p>Adults, 18 and over. The characters come in all ages. The players don’t.</p></details>
   </div>
  </div>
 </section>
 
-<!-- Free for everyone, previews for supporters -->
-<section class="section" id="editions">
- <div class="wrap">
-  <div class="section-head reveal">
-   <p class="eyebrow">Free, with early previews</p>
-   <h2>One free download. New features arrive early for supporters.</h2>
-  </div>
-  <div class="editions">
-   <article class="edition reveal">
-    <h3>Free for everyone</h3>
-    <p class="edition-sub">The full Live Chat experience, in test.</p>
-    <ul class="ticks">
-     <li>Live Chat with any Sim on your lot</li>
-     <li>Sim-inspired personalities and backstories</li>
-     <li>Needs, moods and relationships in every reply</li>
-     <li>Actions and gestures in the game</li>
-     <li>Control center and one-click setup</li>
-    </ul>
-    <a class="btn btn-quiet" href="#download">Download</a>
-   </article>
-   <article class="edition edition-premium reveal">
-    <h3>Supporter Early Access <span class="tag">Early access</span></h3>
-    <p class="edition-sub">New features arrive here first during testing. After the early-access period, all gameplay features are released free to everyone.</p>
-    <ul class="ticks">
-     <li>Everything in Free</li>
-     <li>Independent Sims (currently in supporter early access)</li>
-     <li>Gameplay mod context (currently in supporter early access)</li>
-     <li>Early previews of what's next</li>
-    </ul>
-    <a class="btn btn-patreon" href="https://www.patreon.com/starmoose/" rel="noopener" target="_blank">
-     <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20c-7-5-9-8.5-9-11.5A4.5 4.5 0 0112 7a4.5 4.5 0 019 1.5c0 3-2 6.5-9 11.5z"/></svg>
-     Support on Patreon
-    </a>
-   </article>
-  </div>
-  <aside class="support reveal">
-   <img src="assets/mark.svg" alt="" width="38" height="38">
-   <p>Agentic Sims is an independent project made by Starmoose. Supporting it on Patreon keeps it growing and lets you try new features first. If you'd rather just play, enjoy it: everything opens to everyone in the end.</p>
-  </aside>
- </div>
-</section>
-
-<!-- Download & setup guide -->
-<section class="section section-tint" id="download">
- <div class="wrap">
-  <div class="section-head reveal">
-   <p class="eyebrow">Download &amp; setup guide</p>
-   <h2>Download Agentic Sims for The Sims 4.</h2>
-   <p class="section-sub">You need two things: Voxta, which gives your Sims their voice, and Agentic Sims, which brings Voxta into your game.</p>
-  </div>
-  <aside class="test-build reveal" id="test-build" aria-labelledby="test-build-title">
-   <div class="test-build-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9 15.5H3zM12 10v4.5M12 17v.2"/></svg></div>
-   <div>
-    <h3 id="test-build-title">This is a test build, not a finished release</h3>
-    <p>Agentic Sims is shared early so people can help test it before the first public release candidate. Please go in expecting rough edges:</p>
-    <ul>
-     <li><strong>Things will break.</strong> Features may misbehave or not work at all, and updates can change how things work.</li>
-     <li><strong>Keep your main save out of it.</strong> Play on a copy of a save, or start a new one just for testing.</li>
-     <li><strong>Back up first.</strong> Copy your <code>Documents\Electronic Arts\The Sims 4\saves</code> folder somewhere safe before installing.</li>
-    </ul>
-   </div>
-  </aside>
-
-  <aside class="release-highlights" aria-labelledby="manual-update-title">
-   <p class="eyebrow">Already using Agentic Sims?</p>
-   <h3 id="manual-update-title">Updating is automatic.</h3>
-   <p>On 0.3.13 or newer, Agentic Sims offers this update by itself (or click <strong>Check for updates</strong>). On an older version? Download the ZIP below once, extract it and run <strong>AgenticSims.Setup.exe</strong> with Sims 4 closed, choosing your existing installation to keep its settings.</p>
-  </aside>
-
-  <aside class="release-highlights" id="release-notes" aria-labelledby="release-title">
-   <p class="eyebrow">Latest release · 0.3.23-preview</p>
-   <h3 id="release-title">The one with the blue plumbob.</h3>
-   <ul>
-    <li><strong>A plumbob of their own</strong> (early access): blue over Sims living their own lives, pulsing while they think or act.</li>
-    <li><strong>Chats that stay connected</strong>, with fixes for big saves and slower drives.</li>
-    <li><strong>Sims who follow through</strong> and know what really happened.</li>
-    <li><strong>Snappier replies</strong>, and Sims who come over before they ask to talk.</li>
-    <li><strong>Sort the Live Chat list</strong>, including by AI controlled.</li>
-    <li><strong>Anonymous problem reports</strong> you read before you send.</li>
-   </ul>
-   <p>Still a test build: please play on a spare save and tell us what you find. Every gameplay feature is free for everyone after its early-access period.</p>
-   <div class="dl-actions">
-    <a class="link" href="https://github.com/seeingterra/agentic-sims/releases/tag/v0.3.23-preview">0.3.23 hotfix: far fewer freezes with lots of mods →</a> · <a class="link" href="https://github.com/seeingterra/agentic-sims/releases/tag/v0.3.21-preview">0.3.21 release notes →</a>
-    <a class="link" href="https://github.com/seeingterra/agentic-sims/releases">Full changelog</a>
-   </div>
-  </aside>
-
-  <div class="dl-grid">
-   <article class="dl-card dl-voxta reveal">
-    <span class="dl-step">First</span>
-    <h3>Get Voxta</h3>
-    <p>Voxta is the AI character platform that does the talking. Pick the AI models and voices you like, run them on your own PC or use Voxta Cloud, and keep your characters in one place.</p>
-    <div class="dl-actions">
-     <a class="btn btn-patreon" href="https://portal.voxta.ai/downloads/voxta-server?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=guide-download" rel="noopener" target="_blank">Download Voxta</a>
-     <a class="link" href="https://doc.voxta.ai/docs/server/get-started/install?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=guide-install-docs" rel="noopener" target="_blank">Voxta install guide</a>
-    </div>
-   </article>
-   <article class="dl-card dl-main reveal">
-    <span class="dl-step">Then</span>
-    <h3>Get the Agentic Sims test build</h3>
-    <p>One ZIP with everything included: the mod, the control center, the Live Chat panel, Python and .NET. Free, Windows 10 or 11, about 200 MB.</p>
-    <div class="dl-actions">
-     <a class="btn btn-hero" data-download href="https://github.com/seeingterra/agentic-sims/releases/latest/download/Agentic-Sims.zip">
-      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5V15M7 10.5l5 5 5-5M4.5 20h15"/></svg>
-      Download test build (ZIP)
-     </a>
-     <a class="link" href="https://github.com/seeingterra/agentic-sims/releases/latest" rel="noopener">Release notes &amp; checksums</a>
-    </div>
-   </article>
-   <article class="dl-card reveal">
-    <span class="dl-step">Optional</span>
-    <h3>Supporter Early Access</h3>
-    <p>Test upcoming features before public release, in the same download. Independent Sims and mod-context features are currently in early access and will be released free to all players after testing. Sign in under <strong>Mods &amp; Integrations</strong> in the app.</p>
-    <div class="dl-actions">
-     <a class="btn btn-quiet" href="https://www.patreon.com/starmoose/" rel="noopener" target="_blank">Previews on Patreon</a>
-    </div>
-   </article>
-  </div>
-
-  <ol class="guide reveal">
-   <li>
-    <h3>Set up Voxta</h3>
-    <p>Install Voxta and finish its welcome setup. The easiest start is <strong>Voxta Lite with Voxta Cloud</strong>: everything runs in the cloud, and free accounts get a monthly allowance of credits. Want it all on your PC? See <a href="#voxta">Voxta setups</a>. Leave Voxta running. <a href="https://doc.voxta.ai/docs/server/get-started/install?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=guide-step-1" rel="noopener" target="_blank">How to install Voxta</a></p>
-    <ul class="services">
-     <li><span class="tag tag-need">Required</span><strong>Text generation</strong><span>Writes what your Sims say and picks their actions and gestures. Voxta Cloud's default model works well; keep it.</span></li>
-     <li><span class="tag tag-rec">Recommended</span><strong>Text-to-speech</strong><span>So you hear your Sims. On Voxta Cloud: UnrealSpeech is the cheapest, Cartesia the quickest, ElevenLabs the most expressive (costs more).</span></li>
-     <li><span class="tag">Optional</span><strong>Speech-to-text</strong><span>Only for talking out loud instead of typing.</span></li>
-     <li><span class="tag">Optional</span><strong>Memory</strong><span>Helps characters Agentic Sims creates remember more over time.</span></li>
-    </ul>
-   </li>
-   <li>
-    <h3>Back up your saves, then quit The Sims 4</h3>
-    <p>Copy your <code>saves</code> folder somewhere safe and plan to test on a copy or a new save. Setup never closes your game for you; if it's open, setup waits and carries on by itself once you quit.</p>
-   </li>
-   <li>
-    <h3>Extract the whole ZIP</h3>
-    <p>Right-click the download, choose <strong>Extract All</strong>, and extract into a new folder. Don't run anything from inside the ZIP.</p>
-   </li>
-   <li>
-    <h3>Run AgenticSims.Setup.exe</h3>
-    <p>It finds your game and any earlier version by itself. Click <strong>Install now</strong> and watch the progress bar. Your saves aren't touched, and script mods are switched on for you.</p>
-    <p class="tip">Windows may say it protected your PC, because the app is new and not code-signed. Choose <strong>More info → Run anyway</strong>. To double-check the download, compare it with <code>SHA256SUMS.txt</code> from the release.</p>
-   </li>
-   <li>
-    <h3>Connect to Voxta (just once)</h3>
-    <p>Click <strong>Open Agentic Sims</strong>, go to <strong>Connections</strong> and choose <strong>Connect to Voxta</strong>. Copy the code it shows, select <strong>Open Voxta approval page</strong>, enter the code and approve both permissions.</p>
-   </li>
-   <li>
-    <h3>Play and talk</h3>
-    <p>Start The Sims 4 in <strong>windowed</strong> or <strong>borderless</strong> mode and load a household. Click a Sim, choose <strong>Agentic Sims → Live Chat</strong>, and say hello.</p>
-   </li>
-  </ol>
-
-  <div class="guide-help reveal">
-   <div><h3>Updating</h3><p>Download the new version and run its setup. It updates in place and keeps your Sims, personalities, chats and Voxta pairing.</p></div>
-   <div><h3>Something stuck?</h3><p>In the Live Chat panel, open <strong>⋯ Options</strong> and choose <strong>Reconnect to Voxta</strong> or <strong>Restart Agentic Sims</strong>. The control center's <strong>Connections</strong> page can test Voxta too.</p></div>
-   <div><h3>Found a problem?</h3><p>Open <strong>Support</strong> in the app and send an anonymous report. You see everything in it first, and it helps get Agentic Sims ready for its public release.</p></div>
-  </div>
- </div>
-</section>
-
-<!-- FAQ -->
-<section class="section" id="faq">
- <div class="wrap faq-wrap">
-  <div class="section-head reveal">
-   <p class="eyebrow">Questions</p>
-   <h2>Agentic Sims FAQ.</h2>
-  </div>
-  <div class="faq reveal">
-   <details>
-    <summary>Is it finished?</summary>
-    <p>No. This is a pre-release test build, shared before the first public release candidate. Some features haven't been tried in a running game yet, things can break, and updates may change how it works. Play on a copy of a save, not your main one.</p>
-   </details>
-   <details>
-    <summary>What exactly is Agentic Sims?</summary>
-    <p>A mod for The Sims 4 plus a small Windows app. The mod tells the app what's happening in your game; the app connects your Sims to Voxta, so you can talk with them and they can respond and act in the game.</p>
-   </details>
-   <details>
-    <summary>Can I really just talk to them?</summary>
-    <p>Yes. Turn on the microphone in the Live Chat panel and talk normally. Voxta listens, notices when you've finished a sentence and sends it; the Sim answers in their own voice. Pick your microphone and speakers in the panel's options, and turn on <strong>Let me interrupt</strong> if you like jumping in (headphones help).</p>
-   </details>
-   <details>
-    <summary>What do I need to play?</summary>
-    <p>The Sims 4 on Windows 10 or 11, and <a href="https://voxta.ai/?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=faq" rel="noopener" target="_blank">Voxta</a>, a separate app that runs the AI models and voices you choose. Everything else (Python, .NET and the mod) comes in the download.</p>
-   </details>
-   <details>
-    <summary>Which Voxta services do I need?</summary>
-    <p><strong>Text generation is the only one you need.</strong> It writes your Sims' replies and chooses their actions and gestures, so leave action inference on its default (handled by text generation). <strong>Text-to-speech is recommended</strong> so you can hear them. Speech-to-text (talking instead of typing) and Memory are optional. Voxta Lite with Voxta Cloud covers all of these with no local setup.</p>
-   </details>
-   <details>
-    <summary>My old dashboard cannot find the update. What should I do?</summary>
-    <p><strong>Download the latest release manually, once.</strong> Save and close Sims 4, extract the entire ZIP and run AgenticSims.Setup.exe. Select the existing installation to preserve settings and pairing. Older versions cannot gain the new update-checking code remotely. After upgrading, checks run at startup and every 15 minutes while the app or setup is open, with a manual check button and visible failure messages.</p>
-   </details>
-   <details>
-    <summary>Will enabling memory or refreshing a profile erase my Sim's history?</summary>
-    <p>These features update the existing character in place. Memory setup reuses its private book and preserves existing entries and attached books. Profile refresh retains custom text and your backstory, writes only the profile, and backs up the original. It does not replace the character or saved chat. Locked characters are left alone. Memory remains experimental and requires Voxta's Summarization and Memory services; if setup is pending, review the reason on the Sim page and reconnect after it is ready.</p>
-   </details>
-   <details>
-    <summary>How do I hear my Sims? Is speech playback experimental?</summary>
-    <p><strong>Yes. In-game speech is an early experimental preview.</strong> Enable a text-to-speech service in Voxta and choose an available voice for the linked character. Start Live Chat, then leave <strong>Hear their voice · experimental</strong> on in the panel's ⋯ menu. It defaults on and remembers your choice. Send a new message after connecting; old replies are not replayed. Audio uses your Windows output device. Microphone input is separate and still opens in your browser.</p>
-   </details>
-   <details>
-    <summary>TTS is enabled in Voxta. Why is the chat silent?</summary>
-    <p>Check <strong>Hear their voice</strong>, Windows volume/mixer and output device, and the linked character's voice in Voxta. Only one player can own a chat's audio: turn off speech playback in another browser/dashboard before using the in-game panel. After fixing a service, toggle playback off/on and send a new message. This first native player targets WAV/MP3; some provider formats or Windows media setups may fail. You can keep typing while speech is off. Audible playback across real providers is still being tested.</p>
-   </details>
-   <details>
-    <summary>Why does a conversation take a long time to open?</summary>
-    <p>A new personality, a cold local model or a busy Voxta service can take time. This update moves portraits off the startup path and avoids repeated personality checks. The app's Activity view now records preparation and connection durations. If it is still slow, report those timings, your service names and whether the chat was new or resumed. Never share API keys or tokens. We have not yet measured a live-game speed improvement.</p>
-   </details>
-   <details>
-    <summary>Which Voxta Cloud model should I use?</summary>
-    <p><strong>Keep Voxta Cloud's default model.</strong> It's a high-quality general-purpose model that Voxta tunes over time, and it handles conversation and action choices well. If you switch, pick one that's good at following instructions: very small models often miss actions and gestures, and bigger models cost more credits per reply. For voices, UnrealSpeech is the cheapest, Cartesia the most responsive, and ElevenLabs the most expressive. Prefer running everything on your own PC? Voxta also supports local models and local voices if you have a capable GPU. <a href="https://doc.voxta.ai/docs/cloud/getting-started?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=faq-cloud" rel="noopener" target="_blank">Voxta Cloud guide</a></p>
-   </details>
-   <details>
-    <summary>Can I play completely offline?</summary>
-    <p>Yes, with a <a href="https://doc.voxta.ai/docs/cloud/plans?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=faq-offline" rel="noopener" target="_blank">Voxta subscription</a>. Agentic Sims itself always runs on your PC. A subscription unlocks the full Voxta Server, so the AI model, voices and speech recognition can run on your PC too. Voxta needs an online sign-in to install its features; after that, every service can run locally, with nothing sent to the cloud and no credits used. Local AI needs a recent NVIDIA GPU with enough video memory.</p>
-   </details>
-   <details>
-    <summary>Is it really free?</summary>
-    <p>Yes. There's one free download with no limits on chats, Sims or households and no pop-ups. Some new features start as previews that Patreon supporters can try early; each one opens to everyone after its preview period.</p>
-   </details>
-   <details>
-    <summary>Could it damage my saves?</summary>
-    <p>Setup never edits your saves, backs up your settings and puts everything back if an install fails. But this is an untested build that changes what Sims do in game, so a save you play with it could end up in a state you don't want. Back up your saves first and test on a copy or a new save.</p>
-   </details>
-   <details>
-    <summary>Does it work in fullscreen?</summary>
-    <p>Use windowed or borderless mode. The Live Chat panel is a separate window that sits beside your game, so exclusive fullscreen isn't supported.</p>
-   </details>
-   <details>
-    <summary>Where do my conversations go?</summary>
-    <p>Agentic Sims runs on your own PC and talks only to your Voxta. Voxta then uses whichever AI services you've set up there; if those are online services, they receive the conversation and the game details that go with it.</p>
-   </details>
-   <details>
-    <summary>Does it work with my other mods?</summary>
-    <p>Sims can use the interactions your game offers, including ones added by other mods, and you can switch any interaction off. Agentic Sims can also read extra context from some popular gameplay mods. That's a preview feature right now, off by default and still being tested. See <a href="#mods">mod support</a> for the full list.</p>
-   </details>
-   <details>
-    <summary>Can Sims do things on their own?</summary>
-    <p>Yes, with Independent Sims: Sims you pick on the current lot make their own choices at a relaxed pace. You decide who, and you can switch it off at any time. It's a preview feature right now that supporters can try early, and it opens to everyone after its preview period.</p>
-   </details>
-   <details>
-    <summary>How do I update or remove it?</summary>
-    <p>To update, run the new setup: it updates in place and keeps your Sims, personalities, chats and Voxta pairing. To remove it, close the app, delete the <code>VoxtaSims</code> folder in your game's Mods folder and delete the Agentic Sims folder.</p>
-   </details>
-   <details>
-    <summary>Is this an official Sims product?</summary>
-    <p>No. Agentic Sims is an unofficial fan-made mod. It isn't made, endorsed or supported by Electronic Arts, Maxis or Voxta.</p>
-   </details>
-  </div>
- </div>
-</section>
-
-<!-- Final call -->
-<section class="final">
- <div class="stars" aria-hidden="true"></div>
- <div class="wrap final-inner reveal">
-  <img src="assets/mark.svg" alt="" width="58" height="58" class="final-gem">
-  <h2>Say hello to your Sims.</h2>
-  <p>Free to try. Still a test build, so bring a spare save.</p>
-  <div class="cta-row cta-center">
-   <a class="btn btn-hero" href="#download">Try the test build</a>
-   <a class="btn btn-ghost" href="https://www.patreon.com/starmoose/" rel="noopener">Support on Patreon</a>
-  </div>
- </div>
+<!-- The film -->
+<section class="finale" id="film" aria-labelledby="film-title">
+ <h2 id="film-title" class="hidden">She knows. The Agentic Sims teaser</h2>
+ <a class="poster" href="film/teaser.mp4" data-film="teaser">
+  <img src="film/teaser.webp" alt="Siobhan winks. The words say: She knows. You imagined her." width="1920" height="1080" loading="lazy">
+  <span class="button main">Watch the film, 2:39</span>
+ </a>
 </section>
 
 </main>
 
-<footer class="footer">
- <div class="wrap footer-row">
-  <div>
-   <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="20" height="20"><span>Agentic <span class="sims">Sims</span></span></a>
-   <p>Pre-release test build. Not for your main save.</p>
+<footer>
+ <section class="wide print" id="small-print" aria-labelledby="print-title">
+  <h2 id="print-title">The small print, at a readable size.</h2>
+  <div class="print-grid">
+   <div><h3>They aren’t real</h3><p>Every character here is made with AI, and so are the voices. What they say is made up. Enjoy the company, but please don’t take medical, legal or money advice from a vampire.</p></div>
+   <div><h3>It isn’t finished</h3><p>You’re looking at pre-release footage, recorded in Creator Studio and not in a running game. Looks and features may change before release, and some may arrive later or not at all. Plans are plans, not promises.</p></div>
+   <div><h3>We’re independent</h3><p>Agentic Sims is an unofficial, independent project. It is not affiliated with, endorsed by or sponsored by Electronic Arts, Maxis, KRAFTON, Voxta or any other company named here. They built worlds worth caring about. Please don’t send them our bugs.</p></div>
+   <div><h3>What belongs to whom</h3><p>The Sims is a trademark of Electronic Arts Inc. Some clothing, hair and body models in these pictures are from The Sims 4, © Electronic Arts Inc. inZOI and the zoi at the end of the film are © KRAFTON, Inc. All other names and logos belong to their owners.</p></div>
+   <div><h3>Thank you</h3><p>Film voices: ElevenLabs and VoxCPM2. Film music: ElevenLabs. Wren’s voice was made with VoxCPM2 and shaped from the <a href="https://doi.org/10.7488/ds/2645" rel="noopener">CSTR VCTK Corpus</a> by Junichi Yamagishi, Christophe Veaux and Kirsten MacDonald, University of Edinburgh, under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, changed by us. Typeface: Inter, under the <a href="assets/fonts/LICENSE.txt">SIL Open Font License</a>.</p></div>
+   <div><h3>Before you play</h3><p>For adults, 18 and over. You need your own copy of the game. Back up your saves first. Marta would. The full <a href="terms.html">terms</a> and <a href="privacy.html">privacy policy</a> apply, and this website sets no cookies and has no trackers.</p></div>
   </div>
+ </section>
+ <div class="wide foot">
+  <a class="brand" href="./"><img src="assets/mark.svg" alt="" width="24" height="24" loading="lazy"><span>Agentic Simulations</span></a>
   <nav aria-label="Footer">
-   <a href="#download">Download</a>
-   <a href="https://github.com/seeingterra/agentic-sims/releases">Changelog</a>
-   <a href="https://voxta.ai/?utm_source=agentic-sims&amp;utm_medium=referral&amp;utm_campaign=agentic-sims-site&amp;utm_content=footer" rel="noopener" target="_blank">Voxta</a>
    <a href="https://www.patreon.com/starmoose/" rel="noopener">Patreon</a>
-   <a href="#faq">FAQ</a>
+   <a href="guide.html">0.3 guide and download</a>
+   <a href="https://github.com/seeingterra/agentic-sims/releases" rel="noopener">Release notes</a>
    <a href="privacy.html">Privacy</a>
    <a href="terms.html">Terms</a>
   </nav>
  </div>
- <p class="wrap legal">Agentic Sims is an unofficial fan-made mod and is not affiliated with, endorsed or sponsored by Electronic Arts Inc., Maxis or Voxta. The Sims is a trademark of Electronic Arts Inc. Screenshots show the Agentic Sims app with a made-up household.</p>
 </footer>
+
+<dialog class="theatre" id="theatre" aria-label="The Agentic Sims film">
+ <video id="teaser" poster="film/teaser.webp" width="1600" height="900" preload="none" playsinline controls></video>
+ <button class="button glass small" type="button" data-close>Close</button>
+</dialog>
 </body>
 </html>
